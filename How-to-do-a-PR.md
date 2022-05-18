@@ -18,4 +18,7 @@ git commit -m 'Message'
 git push --set-upstream https://github.com/Organization/REPO-NAME natives-src
 ```
 6) Do a PR from github.
+
 ![image](https://user-images.githubusercontent.com/60224159/169115221-26ba5366-085c-47b0-83c9-bac48aee3418.png)
+
+![image](https://user-images.githubusercontent.com/60224159/169115578-74237a5a-7761-4d30-aa2d-4cfd9f0e97db.png)
