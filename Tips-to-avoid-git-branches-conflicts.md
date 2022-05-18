@@ -22,3 +22,12 @@ git push --set-uptstream https://github.com/Organization/REPO-NAME foo-feature
 ```
 - Then create a PR.
 - Repeat the same thing with `baz-feature`.
+
+2) Avoid this : 
+```bash
+git checkout -b foo-feature
+```
+```bash
+git checkout -b baz-feature
+```
+Because, this creates the new branches from the current ones, this will show conflicts if the parent branch has a changeable PR.
