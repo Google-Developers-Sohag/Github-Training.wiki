@@ -31,3 +31,4 @@ git checkout -b foo-feature
 git checkout -b baz-feature
 ```
 Because, this creates the new branches from the current ones, this will show conflicts if the parent branch has a changeable PR.
+--All branches should be created from the master--
