@@ -19,7 +19,8 @@ Writing objects: 100% (7/7), 3.48 KiB | 712.00 KiB/s, done.
 Total 7 (delta 0), reused 0 (delta 0)
 To https://github.com/Google-Developers-Sohag/Github-Training.git
  * [new branch]      master -> master
-Branch 'master' set up to track remote branch 'master' from 'https://github.com/Google-Developers-Sohag/Github-Training.git'.
+Branch 'master' set up to track remote branch 'master' 
+from 'https://github.com/Google-Developers-Sohag/Github-Training.git'.
 ```
 
 1) git init -> initializes github for this package.
