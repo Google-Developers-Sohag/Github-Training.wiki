@@ -8,7 +8,8 @@ pavl@pavl-machine:/home/twisted/GradleProjects/DummyJni$ git commit -m 'Test mas
  3 files changed, 1 insertion(+), 1 deletion(-)
  rename TestJni.class => master/TestJni.class (100%)
  rename libTestJni.so => master/libTestJni.so (100%)
-pavl@pavl-machine:/home/twisted/GradleProjects/DummyJni$ git push --set-upstream https://github.com/Google-Developers-Sohag/Github-Training.git master
+pavl@pavl-machine:/home/twisted/GradleProjects/DummyJni$ 
+git push --set-upstream https://github.com/Google-Developers-Sohag/Github-Training.git master
 Username for 'https://github.com': 
 Password for 'https://scrappers.tm@gmail.com@github.com': 
 Counting objects: 7, done.
