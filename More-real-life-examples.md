@@ -2,6 +2,6 @@
 
 <img src="https://github.com/Google-Developers-Sohag/Github-Training/blob/master/screenshots/Example%231.jpg"></img>
 
-1) `shared-folder`, `build-folder` and `native-byte-buffer` features created from different branches emerging from the master.
+2) `shared-folder`, `build-folder` and `native-byte-buffer` features created from different branches emerging from the master.
 
 <img src="https://github.com/Google-Developers-Sohag/Github-Training/blob/master/screenshots/Example%232%23filtered.jpg"></img>
